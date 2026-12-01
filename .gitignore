@@ -1,0 +1,8 @@
+node_modules/
+client/node_modules/
+client/dist/
+.env
+server/data/store.json
+server/data/live_dps.json
+server/data/telegram_channels.json
+*.log

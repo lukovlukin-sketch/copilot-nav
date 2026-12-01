@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: copilot-nav-tatarstan
+    runtime: node
+    plan: free
+    buildCommand: npm run deploy:build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DISABLE_TUNNEL
+        value: "1"
